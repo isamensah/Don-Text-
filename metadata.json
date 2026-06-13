@@ -1,0 +1,6 @@
+{
+  "name": "Don Text",
+  "description": "An AI-powered messaging scanner and reader app. Reads out text and documents with dynamically adapted tones and sentiment analyzer, plus an environmental camera parser to explain the meaning of objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
